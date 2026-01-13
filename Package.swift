@@ -18,7 +18,7 @@ let package = Package(
         .package(
             name: "AlCore",
             url: "https://github.com/Alviere/alviere-core-ios.git",
-            .exact("0.9.29")
+            .exact("0.9.30")
         )
     ],
     targets: [
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "CardsSDK",
-            url: "https://github.com/Alviere/alviere-cards-ios/releases/download/0.9.29/CardsSDK.xcframework.zip",
-            checksum: "5fda22964500d581c3f2eaf4ce9c1e286f3ea3065621e2b13db7fe9d1f446c51"
+            url: "https://github.com/Alviere/alviere-cards-ios/releases/download/0.9.30/CardsSDK.xcframework.zip",
+            checksum: "0cd01f0ef2876d8fc312a0390ee3c96953bcfc9a31c546a64d8117f446cf9dfe"
         )
     ]
 )
