@@ -5,7 +5,7 @@ let package = Package(
     name: "CardsSDK",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -18,7 +18,7 @@ let package = Package(
         .package(
             name: "AlCore",
             url: "https://github.com/Alviere/alviere-core-ios.git",
-            .exact("0.9.32")
+            .exact("0.9.33")
         )
     ],
     targets: [
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "CardsSDK",
-            url: "https://github.com/Alviere/alviere-cards-ios/releases/download/0.9.32/CardsSDK.xcframework.zip",
-            checksum: "e89c53766a8068d49c4f6f278f9c6d6c58a5628c613f6864b3381fbd1dd37549"
+            url: "https://github.com/Alviere/alviere-cards-ios/releases/download/0.9.33/CardsSDK.xcframework.zip",
+            checksum: "3fddb815e1fce023fe24aa326fcfb0866efc2cdadac2fbdf407a22fe4baf3b87"
         )
     ]
 )
